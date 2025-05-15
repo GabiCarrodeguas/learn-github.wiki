@@ -1,0 +1,1 @@
+wiki = base de conhecimento / biblioteca com infs para o uso adequado do documento , referencias técnicas ,arquitetura, instruções 
